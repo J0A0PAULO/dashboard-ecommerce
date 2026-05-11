@@ -8,7 +8,7 @@ Dashboard criado a partir de uma base com quase 10 mil registros de vendas do an
 
 ## Preview
 
-![Dashboard E-commerce](DASHBOARD E-COMMERCE.png)
+![Dashboard E-commerce](DASHBOARD%20E-COMMERCE.png)
 
 ## Indicadores apresentados
 
